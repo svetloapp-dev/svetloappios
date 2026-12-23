@@ -1,0 +1,221 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+
+/* Begin PBXBuildFile section */
+        A51000000000000000000001 /* SvetloNightApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A51000000000000000000011; };
+        A51000000000000000000002 /* JournalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A51000000000000000000012; };
+        A51000000000000000000003 /* NightSky.swift in Sources */ = {isa = PBXBuildFile; fileRef = A51000000000000000000013; };
+        A51000000000000000000004 /* Journal.swift in Sources */ = {isa = PBXBuildFile; fileRef = A51000000000000000000014; };
+        A51000000000000000000005 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A51000000000000000000015; };
+        A51000000000000000000006 /* apple.png in Resources */ = {isa = PBXBuildFile; fileRef = A51000000000000000000016; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+        A51000000000000000000011 /* SvetloNightApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SvetloNightApp.swift; sourceTree = "<group>"; };
+        A51000000000000000000012 /* JournalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalView.swift; sourceTree = "<group>"; };
+        A51000000000000000000013 /* NightSky.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NightSky.swift; sourceTree = "<group>"; };
+        A51000000000000000000014 /* Journal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Journal.swift; sourceTree = "<group>"; };
+        A51000000000000000000015 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+        A51000000000000000000016 /* apple.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = apple.png; sourceTree = "<group>"; };
+        A51000000000000000000017 /* SvetloNight.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SvetloNight.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+        A51000000000000000000033 /* Frameworks */ = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+        A51000000000000000000021 = {
+            isa = PBXGroup;
+            children = (A51000000000000000000022, A51000000000000000000023, A51000000000000000000024);
+            sourceTree = "<group>";
+        };
+        A51000000000000000000022 /* SvetloNight */ = {
+            isa = PBXGroup;
+            children = (
+                A51000000000000000000011 /* SvetloNightApp.swift */,
+                A51000000000000000000012 /* JournalView.swift */,
+                A51000000000000000000013 /* NightSky.swift */,
+                A51000000000000000000014 /* Journal.swift */,
+                A51000000000000000000015 /* Assets.xcassets */,
+            );
+            path = SvetloNight;
+            sourceTree = "<group>";
+        };
+        A51000000000000000000023 /* images */ = {
+            isa = PBXGroup;
+            children = (A51000000000000000000016 /* apple.png */);
+            path = images;
+            sourceTree = "<group>";
+        };
+        A51000000000000000000024 /* Products */ = {
+            isa = PBXGroup;
+            children = (A51000000000000000000017 /* SvetloNight.app */);
+            name = Products;
+            sourceTree = "<group>";
+        };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+        A51000000000000000000041 /* SvetloNight */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A51000000000000000000062;
+            buildPhases = (
+                A51000000000000000000031 /* Sources */,
+                A51000000000000000000033 /* Frameworks */,
+                A51000000000000000000032 /* Resources */,
+            );
+            buildRules = ();
+            dependencies = ();
+            name = SvetloNight;
+            productName = SvetloNight;
+            productReference = A51000000000000000000017;
+            productType = "com.apple.product-type.application";
+        };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+        A51000000000000000000042 /* Project object */ = {
+            isa = PBXProject;
+            attributes = {
+                LastSwiftUpdateCheck = 1500;
+                LastUpgradeCheck = 1500;
+                TargetAttributes = {
+                    A51000000000000000000041 = { CreatedOnToolsVersion = 15.0; };
+                };
+            };
+            buildConfigurationList = A51000000000000000000061;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = "zh-Hans";
+            hasScannedForEncodings = 0;
+            knownRegions = ("zh-Hans", Base);
+            mainGroup = A51000000000000000000021;
+            productRefGroup = A51000000000000000000024;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (A51000000000000000000041 /* SvetloNight */);
+        };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+        A51000000000000000000032 /* Resources */ = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                A51000000000000000000005 /* Assets.xcassets in Resources */,
+                A51000000000000000000006 /* apple.png in Resources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+        A51000000000000000000031 /* Sources */ = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                A51000000000000000000001 /* SvetloNightApp.swift in Sources */,
+                A51000000000000000000002 /* JournalView.swift in Sources */,
+                A51000000000000000000003 /* NightSky.swift in Sources */,
+                A51000000000000000000004 /* Journal.swift in Sources */,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+        A51000000000000000000051 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                DEBUG_INFORMATION_FORMAT = dwarf;
+                ENABLE_TESTABILITY = YES;
+                IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+                ONLY_ACTIVE_ARCH = YES;
+                SDKROOT = iphoneos;
+                SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+            };
+            name = Debug;
+        };
+        A51000000000000000000052 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+                IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+                SDKROOT = iphoneos;
+                SWIFT_COMPILATION_MODE = wholemodule;
+            };
+            name = Release;
+        };
+        A51000000000000000000053 /* Debug */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_KEY_CFBundleDisplayName = "Svetlo 余晖";
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+                INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                MARKETING_VERSION = 1.0;
+                PRODUCT_BUNDLE_IDENTIFIER = com.svetlo.nightjournal;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Debug;
+        };
+        A51000000000000000000054 /* Release */ = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                CODE_SIGN_STYLE = Automatic;
+                CURRENT_PROJECT_VERSION = 1;
+                GENERATE_INFOPLIST_FILE = YES;
+                INFOPLIST_KEY_CFBundleDisplayName = "Svetlo 余晖";
+                INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+                INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+                MARKETING_VERSION = 1.0;
+                PRODUCT_BUNDLE_IDENTIFIER = com.svetlo.nightjournal;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = "1,2";
+            };
+            name = Release;
+        };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+        A51000000000000000000061 /* Project configurations */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (A51000000000000000000051, A51000000000000000000052);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+        A51000000000000000000062 /* Target configurations */ = {
+            isa = XCConfigurationList;
+            buildConfigurations = (A51000000000000000000053, A51000000000000000000054);
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+/* End XCConfigurationList section */
+    };
+    rootObject = A51000000000000000000042 /* Project object */;
+}
